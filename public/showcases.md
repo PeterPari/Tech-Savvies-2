@@ -28,7 +28,7 @@ We built a fantasy encyclopedia website for a vast lore web. This client reached
 
 [eldunary.org - Tales of Eldunary: Encyclopedia](https://eldunary.org/)
 
-![The Eldunary home page, with the headline The Living Encyclopedia and buttons for Explore the World, View World Map and Connection Graph](https://tech-savvies.com/assets/img/eldunary.webp)
+![The Eldunary home page, with the heading Digital Encyclopedia and links to Places, People and History](https://tech-savvies.com/assets/img/eldunary.webp)
 
 - New Website Build
 - Interactive Maps
